@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Local Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Local Store</h1>
+  <a href="cart.html" class="cart-btn">🛒 Cart (<span id="cartCount">0</span>)</a>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h2>Fresh Groceries, Everyday</h2>
+  <p>From your trusted local store</p>
+  <button>Start Shopping</button>
+</section>
+
+<!-- CATEGORIES -->
+<section class="categories">
+  <div>🌾 Rice</div>
+  <div>🛢 Oil</div>
+  <div>🍬 Sugar</div>
+  <div>🥦 Vegetables</div>
+  <div>🥛 Dairy</div>
+</section>
+
+<!-- PRODUCTS -->
+<div class="products">
+  <div class="card">
+    <img src="https://via.placeholder.com/200">
+    <h3>Rice Bag</h3>
+    <p>₹1200</p>
+    <button onclick="addToCart('Rice Bag',1200)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/200">
+    <h3>Cooking Oil</h3>
+    <p>₹180</p>
+    <button onclick="addToCart('Cooking Oil',180)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/200">
+    <h3>Sugar</h3>
+    <p>₹45</p>
+    <button onclick="addToCart('Sugar',45)">Add to Cart</button>
+  </div>
+</div>
+
+<footer>
+  © 2026 Local Store | Fresh & Trusted
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
